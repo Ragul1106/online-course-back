@@ -23,9 +23,9 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 SECRET_KEY = 'django-insecure-lzjsgdym9^#@p#11$&pkdm2385s+&bqq=9f=ayb2p---&^-p+('
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = True
+DEBUG = False
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['*']
 
 
 # Application definition
@@ -117,7 +117,7 @@ USE_I18N = True
 USE_TZ = True
 
 CORS_ALLOWED_ORIGINS = [
-    "http://localhost:5173",
+    "https://online-course-front.vercel.app", "http://localhost:5173",
 ]
 
 # Static files (CSS, JavaScript, Images)
